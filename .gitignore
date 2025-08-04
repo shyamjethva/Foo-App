@@ -1,0 +1,22 @@
+# Node modules (don't upload 1000s of packages)
+node_modules/
+
+# Environment variables (contains sensitive keys like DB, JWT_SECRET)
+.env
+
+# Log files
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor specific
+.vscode/
+.idea/
+
+# Optional: ignore build or coverage folders (if you ever use them)
+dist/
+coverage/
